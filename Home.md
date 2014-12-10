@@ -7,15 +7,15 @@ With the web panel you are able to create, modify or destroy OpenVz virtual mach
 Daemon is used directly on the OpenVz server. It's executes the orders gave by the web panel.
 
 ### Install Openvz
-* [Centos 6.4](Install OpenVZ on Centos 6.4)
+* [Centos 6.x](Install OpenVZ on Centos 6.x)
 * [Debian Wheezy](Install OpenVZ on Debian Wheezy)
 
 ### Install VCA daemon
-* [Centos 6.4](Install VCA Daemon on Centos 6.4)
+* [Centos 6.x](Install VCA Daemon on Centos 6.x)
 * [Debian Wheezy](Install VCA Daemon on Debian Wheezy)
 
 ### Install web interface
-* [Centos 6.4](Install VCA Web interface on Centos 6.4)
+* [Centos 6.x](Install VCA Web interface on Centos 6.x)
 * [Centos 7](Install VCA Web interface on Centos 7)
 * [Debian Wheezy](Install VCA Web interface on Debian Wheezy)
 * [Debian Jessie](Install VCA Web interface on Debian Jessie)
