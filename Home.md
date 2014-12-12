@@ -22,3 +22,5 @@ Daemon is used directly on the OpenVz server. It's executes the orders gave by t
 * [Raspbian](Install VCA Web interface on Raspbian)
 * [Ubuntu 12.04](Install VCA Web interface on Ubuntu 12.04)
 * [Ubuntu 14.04](Install VCA Web interface on Ubuntu 14.04)
+
+### [Quick start](Quick start with VCA)
