@@ -8,7 +8,7 @@ You can use the same server for VCA daemon and VCA web panel
 After your first connection, go to "Profile" or "Users" and modify your password
 ![Profile](https://raw.githubusercontent.com/V-Paranoiaque/vca/master/screen/profile.png)
 
-Go to "Physical servers" and click on the cross
+Go to "Physical servers" and click on the cross. Port and security key are stored on your OpenVZ server in /usr/share/vca/daemon/vca.cfg.
 ![New server](https://raw.githubusercontent.com/V-Paranoiaque/vca/master/screen/newserver.png)
 
 If you already have some VPS on this server, click on "Refresh"
