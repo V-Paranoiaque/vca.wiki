@@ -8,19 +8,19 @@ Daemon is used directly on the OpenVz server. It's executes the orders gave by t
 
 ## Install VCA daemon or web interface
 Just run :
-`cd /usr/share/vca/conf && bash vca-linux.bash`
+`cd /usr/share/vca/scripts && bash vca-linux.bash`
 
 ## Supported OS
 
 ### VCA Daemon
 * Centos 6.x
-* Debian 7
+* Debian 7 / 8
+* Ubuntu 12.04 / 14.04 / 15.04
 
 ### Web interface
 * Centos 6.x / 7.x
 * Debian 7 / 8
-* Fedora
 * Raspbian
-* Ubuntu 12.04 / 14.04
+* Ubuntu 12.04 / 14.04 / 15.04
 
 ### [Quick start](Quick start with VCA)
