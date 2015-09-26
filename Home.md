@@ -8,7 +8,7 @@ Daemon is used directly on the OpenVz server. It's executes the orders gave by t
 
 ## Install VCA daemon or web interface
 Just run :
-`cd /usr/share/vca/scripts && bash vca-linux.bash`
+`cd /usr/share/vca/scripts && bash vca-linux.bash`<br/>
 Answer to the questions and visit https://yourdomain.
 
 ## Supported OS
